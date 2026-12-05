@@ -223,7 +223,7 @@ a[target="_blank"]::after {
 
 .navigation-interne a:hover {
   background-color: #F3F5FA;
-  border-left-color: #3346D3;
+  border-left: 3px solid #3346D3;
 }
 
 /* Le dernier lien (Accueil) est séparé des autres */
@@ -506,34 +506,34 @@ section:target > h2 {
 /* ===== Couleur de chaque page (classe du body) ===== */
 
 /* Disparition : rouge */
-.disparition .header-categorie { border-bottom-color: #E5484D; }
+.disparition .header-categorie { border-bottom: 6px solid #E5484D; }
 .disparition .surtitre::before,
 .disparition section > h2::before { background-color: #E5484D; }
-.disparition .navigation-interne a:hover { border-left-color: #E5484D; background-color: #FDECEC; }
-.disparition .article-technologie { border-left-color: #E5484D; }
-.disparition .cartes li { border-top-color: #E5484D; }
+.disparition .navigation-interne a:hover { border-left: 3px solid #E5484D; background-color: #FDECEC; }
+.disparition .article-technologie { border-left: 5px solid #E5484D; }
+.disparition .cartes li { border-top: 5px solid #E5484D; }
 .disparition .competences li:hover { border-color: #E5484D; background-color: #FDECEC; }
 .disparition section:target > h2,
 .disparition .intro-page::first-letter { color: #C42F35; }
 
 /* Transformation : ambre */
-.transformation .header-categorie { border-bottom-color: #F2A516; }
+.transformation .header-categorie { border-bottom: 6px solid #F2A516; }
 .transformation .surtitre::before,
 .transformation section > h2::before { background-color: #F2A516; }
-.transformation .navigation-interne a:hover { border-left-color: #F2A516; background-color: #FDF3DF; }
-.transformation .article-technologie { border-left-color: #F2A516; }
-.transformation .cartes li { border-top-color: #F2A516; }
+.transformation .navigation-interne a:hover { border-left: 3px solid #F2A516; background-color: #FDF3DF; }
+.transformation .article-technologie { border-left: 5px solid #F2A516; }
+.transformation .cartes li { border-top: 5px solid #F2A516; }
 .transformation .competences li:hover { border-color: #F2A516; background-color: #FDF3DF; }
 .transformation section:target > h2,
 .transformation .intro-page::first-letter { color: #A86A00; }
 
 /* Émergents : vert */
-.emergents .header-categorie { border-bottom-color: #12A87A; }
+.emergents .header-categorie { border-bottom: 6px solid #12A87A; }
 .emergents .surtitre::before,
 .emergents section > h2::before { background-color: #12A87A; }
-.emergents .navigation-interne a:hover { border-left-color: #12A87A; background-color: #E2F6EF; }
-.emergents .article-technologie { border-left-color: #12A87A; }
-.emergents .cartes li { border-top-color: #12A87A; }
+.emergents .navigation-interne a:hover { border-left: 3px solid #12A87A; background-color: #E2F6EF; }
+.emergents .article-technologie { border-left: 5px solid #12A87A; }
+.emergents .cartes li { border-top: 5px solid #12A87A; }
 .emergents .competences li:hover { border-color: #12A87A; background-color: #E2F6EF; }
 .emergents section:target > h2,
 .emergents .intro-page::first-letter { color: #0B7D5A; }

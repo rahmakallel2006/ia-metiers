@@ -151,7 +151,9 @@ nav a {
 }
 
 /* Pastille de couleur devant les 3 catégories */
-nav a:nth-child(n+2)::before {
+nav a:nth-child(2)::before,
+nav a:nth-child(3)::before,
+nav a:nth-child(4)::before {
   content: "";
   display: inline-block;
   width: 9px;
@@ -277,9 +279,9 @@ section h2::before {
   margin-top: 18px;
 }
 
-#role-ia aside li:nth-child(1) { border-left-color: #E5484D; }
-#role-ia aside li:nth-child(2) { border-left-color: #F2A516; }
-#role-ia aside li:nth-child(3) { border-left-color: #12A87A; }
+#role-ia aside li:nth-child(1) { border-left: 4px solid #E5484D; }
+#role-ia aside li:nth-child(2) { border-left: 4px solid #F2A516; }
+#role-ia aside li:nth-child(3) { border-left: 4px solid #12A87A; }
 
 #role-ia aside strong {
   font-family: 'Sora', Arial, sans-serif;
@@ -435,9 +437,9 @@ tbody tr:hover {
   border-left: 6px solid #0B1026;
 }
 
-#categories tbody tr:nth-child(1) th { border-left-color: #E5484D; }
-#categories tbody tr:nth-child(2) th { border-left-color: #F2A516; }
-#categories tbody tr:nth-child(3) th { border-left-color: #12A87A; }
+#categories tbody tr:nth-child(1) th { border-left: 6px solid #E5484D; }
+#categories tbody tr:nth-child(2) th { border-left: 6px solid #F2A516; }
+#categories tbody tr:nth-child(3) th { border-left: 6px solid #12A87A; }
 
 #categories td a {
   display: inline-block;
